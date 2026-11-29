@@ -129,6 +129,10 @@ static const u8 sRegionMapPlayerIcon_MayGfx[] = INCBIN_U8("graphics/pokenav/regi
 static const u16 sRegionMapBg_Pal_Hoenn[] = INCBIN_U16("graphics/pokenav/region_map/map.gbapal");
 static const u32 sRegionMapBg_Gfx_Hoenn[] = INCBIN_U32("graphics/pokenav/region_map/map.8bpp.lz");
 static const u32 sRegionMapBg_Tilemap_Hoenn[] = INCBIN_U32("graphics/pokenav/region_map/map.bin.lz");
+// Sevii Islands
+static const u16 sRegionMapBg_Pal_Sevii[] = INCBIN_U16("graphics/pokenav/region_map/sevii_map.gbapal");
+static const u32 sRegionMapBg_Gfx_Sevii[] = INCBIN_U32("graphics/pokenav/region_map/sevii_map.8bpp.lz");
+static const u32 sRegionMapBg_Tilemap_Sevii[] = INCBIN_U32("graphics/pokenav/region_map/sevii_map.bin.lz");
 
 #include "data/region_map/region_map_entries.h"
 #include "data/region_map/region_map_layout.h"
@@ -138,7 +142,9 @@ const u16 *GetCurrentRegionMapBgPal(void)
     switch (GetCurrentRegion())
     {
     case REGION_HOENN:
+        return sRegionMapBg_Pal_Hoenn;
     case REGION_SEVII:
+        return sRegionMapBg_Pal_Sevii;
     case REGION_NONE:
     case REGIONS_COUNT:
         return sRegionMapBg_Pal_Hoenn;
@@ -151,7 +157,9 @@ const u32 *GetCurrentRegionMapBgGfx(void)
     switch (GetCurrentRegion())
     {
     case REGION_HOENN:
+        return sRegionMapBg_Gfx_Hoenn;
     case REGION_SEVII:
+        return sRegionMapBg_Gfx_Sevii;
     case REGION_NONE:
     case REGIONS_COUNT:
         return sRegionMapBg_Gfx_Hoenn;
@@ -164,7 +172,9 @@ const u32 *GetCurrentRegionMapBgTilemap(void)
     switch (GetCurrentRegion())
     {
     case REGION_HOENN:
+        return sRegionMapBg_Tilemap_Hoenn;
     case REGION_SEVII:
+        return sRegionMapBg_Tilemap_Sevii;
     case REGION_NONE:
     case REGIONS_COUNT:
         return sRegionMapBg_Tilemap_Hoenn;
