@@ -1,40 +1,40 @@
 @ Separate selection menus for before the Rainbow Pass is obtained
-EventScript_ChooseDestFromOneIsland::
+EventScript_ChooseDestFromKnotIsland::
 	@goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, EventScript_SeviiDestinationsPage1
 	multichoice 19, 6, MULTI_SEAGALLOP_23, FALSE
 	switch VAR_RESULT
-	case 0, EventScript_SailToTwoIsland2
-	case 1, EventScript_SailToThreeIsland2
+	case 0, EventScript_SailToBoonIsland2
+	case 1, EventScript_SailToKinIsland2
 	case 2, EventScript_CancelSail
 	case 255, EventScript_CancelSail
 	end
 
-EventScript_ChooseDestFromOneIslandVermilionAllowed::
+EventScript_ChooseDestFromKnotIslandVermilionAllowed::
 	multichoice 19, 5, MULTI_SEAGALLOP_V23, FALSE
 	switch VAR_RESULT
 	case 0, EventScript_SailToVermilion2
-	case 1, EventScript_SailToTwoIsland2
-	case 2, EventScript_SailToThreeIsland2
+	case 1, EventScript_SailToBoonIsland2
+	case 2, EventScript_SailToKinIsland2
 	case 3, EventScript_CancelSail
 	case 255, EventScript_CancelSail
 	end
 
-EventScript_ChooseDestFromTwoIsland::
+EventScript_ChooseDestFromBoonIsland::
 	@goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, EventScript_SeviiDestinationsPage1
 	multichoice 19, 6, MULTI_SEAGALLOP_13, FALSE
 	switch VAR_RESULT
-	case 0, EventScript_SailToOneIsland2
-	case 1, EventScript_SailToThreeIsland2
+	case 0, EventScript_SailToKnotIsland2
+	case 1, EventScript_SailToKinIsland2
 	case 2, EventScript_CancelSail
 	case 255, EventScript_CancelSail
 	end
 
-EventScript_ChooseDestFromTwoIslandVermilionAllowed::
+EventScript_ChooseDestFromBoonIslandVermilionAllowed::
 	multichoice 19, 5, MULTI_SEAGALLOP_V13, FALSE
 	switch VAR_RESULT
 	case 0, EventScript_SailToVermilion2
-	case 1, EventScript_SailToOneIsland2
-	case 2, EventScript_SailToThreeIsland2
+	case 1, EventScript_SailToKnotIsland2
+	case 2, EventScript_SailToKinIsland2
 	case 3, EventScript_CancelSail
 	case 255, EventScript_CancelSail
 	end
@@ -44,17 +44,17 @@ EventScript_SailToVermilion2::
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToOneIsland2::
+EventScript_SailToKnotIsland2::
 	setvar VAR_0x8006, SEAGALLOP_KNOT_ISLAND
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToTwoIsland2::
+EventScript_SailToBoonIsland2::
 	setvar VAR_0x8006, SEAGALLOP_BOON_ISLAND
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToThreeIsland2::
+EventScript_SailToKinIsland2::
 	setvar VAR_0x8006, SEAGALLOP_KIN_ISLAND
 	goto EventScript_SailToDest
 	end
@@ -63,8 +63,8 @@ EventScript_ChooseDestFromIsland::
 	@goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, EventScript_SeviiDestinationsPage1
 	multichoice 19, 6, MULTI_SEAGALLOP_12, FALSE
 	switch VAR_RESULT
-	case 0, EventScript_SailToOneIsland2
-	case 1, EventScript_SailToTwoIsland2
+	case 0, EventScript_SailToKnotIsland2
+	case 1, EventScript_SailToBoonIsland2
 	case 2, EventScript_CancelSail
 	case 255, EventScript_CancelSail
 	end
@@ -73,8 +73,8 @@ EventScript_ChooseDestFromIslandVermilionAllowed::
 	multichoice 19, 5, MULTI_SEAGALLOP_V12, FALSE
 	switch VAR_RESULT
 	case 0, EventScript_SailToVermilion2
-	case 1, EventScript_SailToOneIsland2
-	case 2, EventScript_SailToTwoIsland2
+	case 1, EventScript_SailToKnotIsland2
+	case 2, EventScript_SailToBoonIsland2
 	case 3, EventScript_CancelSail
 	case 255, EventScript_CancelSail
 	end
@@ -127,10 +127,10 @@ EventScript_SeviiDestinationsPage1::
 	specialvar VAR_0x8006, GetSelectedSeagallopDestination
 	switch VAR_0x8006
 	case SEAGALLOP_VERMILION_CITY, EventScript_SailToVermilionCity
-	case SEAGALLOP_KNOT_ISLAND,	 EventScript_SailToOneIsland
-	case SEAGALLOP_BOON_ISLAND,	 EventScript_SailToTwoIsland
-	case SEAGALLOP_KIN_ISLAND,   EventScript_SailToThreeIsland
-	case SEAGALLOP_FLOE_ISLAND,	EventScript_SailToFourIsland
+	case SEAGALLOP_KNOT_ISLAND,	 EventScript_SailToKnotIsland
+	case SEAGALLOP_BOON_ISLAND,	 EventScript_SailToBoonIsland
+	case SEAGALLOP_KIN_ISLAND,   EventScript_SailToKinIsland
+	case SEAGALLOP_FLOE_ISLAND,	EventScript_SailToFloeIsland
 	case SEAGALLOP_MORE,		   EventScript_SeviiDestinationsPage2
 	case 255,		  EventScript_CancelSail
 	end
@@ -141,10 +141,10 @@ EventScript_SeviiDestinationsPage2::
 	waitstate
 	specialvar VAR_0x8006, GetSelectedSeagallopDestination
 	switch VAR_0x8006
-	case SEAGALLOP_FLOE_ISLAND,  EventScript_SailToFourIsland
-	case SEAGALLOP_CHRONO_ISLAND,  EventScript_SailToFiveIsland
-	case SEAGALLOP_FORTUNE_ISLAND,   EventScript_SailToSixIsland
-	case SEAGALLOP_QUEST_ISLAND, EventScript_SailToSevenIsland
+	case SEAGALLOP_FLOE_ISLAND,  EventScript_SailToFloeIsland
+	case SEAGALLOP_CHRONO_ISLAND,  EventScript_SailToChronoIsland
+	case SEAGALLOP_FORTUNE_ISLAND,   EventScript_SailToFortuneIsland
+	case SEAGALLOP_QUEST_ISLAND, EventScript_SailToQuestIsland
 	case SEAGALLOP_MORE,		 EventScript_SeviiDestinationsPage1
 	case 255,		EventScript_CancelSail
 	end
@@ -154,37 +154,37 @@ EventScript_SailToVermilionCity::
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToOneIsland::
+EventScript_SailToKnotIsland::
 	setvar VAR_0x8006, SEAGALLOP_KNOT_ISLAND
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToTwoIsland::
+EventScript_SailToBoonIsland::
 	setvar VAR_0x8006, SEAGALLOP_BOON_ISLAND
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToThreeIsland::
+EventScript_SailToKinIsland::
 	setvar VAR_0x8006, SEAGALLOP_KIN_ISLAND
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToFourIsland::
+EventScript_SailToFloeIsland::
 	setvar VAR_0x8006, SEAGALLOP_FLOE_ISLAND
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToFiveIsland::
+EventScript_SailToChronoIsland::
 	setvar VAR_0x8006, SEAGALLOP_CHRONO_ISLAND
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToSixIsland::
+EventScript_SailToFortuneIsland::
 	setvar VAR_0x8006, SEAGALLOP_FORTUNE_ISLAND
 	goto EventScript_SailToDest
 	end
 
-EventScript_SailToSevenIsland::
+EventScript_SailToQuestIsland::
 	setvar VAR_0x8006, SEAGALLOP_QUEST_ISLAND
 	goto EventScript_SailToDest
 	end
