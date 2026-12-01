@@ -608,6 +608,24 @@ static const struct MenuAction MultichoiceList_SeagallopV12[] = {
     { gText_Exit }
 };
 
+static const struct MenuAction MultichoiceList_Island23[] = {
+    { gText_BoonIsland },
+    { gText_KinIsland },
+    { gText_Exit }
+};
+
+static const struct MenuAction MultichoiceList_Island13[] = {
+    { gText_KnotIsland },
+    { gText_KinIsland },
+    { gText_Exit }
+};
+
+static const struct MenuAction MultichoiceList_Island12[] = {
+    { gText_KnotIsland },
+    { gText_BoonIsland },
+    { gText_Exit }
+};
+
 static const struct MenuAction MultichoiceList_SeagallopVermilion[] = {
     { gText_BoonIsland },
     { gText_Exit }
@@ -963,6 +981,9 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_SEAGALLOP_V23]              = MULTICHOICE(MultichoiceList_SeagallopV23),
     [MULTI_SEAGALLOP_V13]              = MULTICHOICE(MultichoiceList_SeagallopV13),
     [MULTI_SEAGALLOP_V12]              = MULTICHOICE(MultichoiceList_SeagallopV12),
+    [MULTI_SEAGALLOP_23]               = MULTICHOICE(MultichoiceList_Island23),
+    [MULTI_SEAGALLOP_13]               = MULTICHOICE(MultichoiceList_Island13),
+    [MULTI_SEAGALLOP_12]               = MULTICHOICE(MultichoiceList_Island12),
 };
 
 const u8 *const gStdStrings[] =
