@@ -458,7 +458,13 @@ static const u8 *GetInteractedMetatileScript(struct MapPosition *position, u8 me
     if (MetatileBehavior_IsPlayerFacingTVScreen(metatileBehavior, direction) == TRUE)
         return EventScript_TV;
     if (MetatileBehavior_IsPC(metatileBehavior) == TRUE)
+    {
+        if (gMapHeader.mapLayout.primaryTileset == &gTileset_SeviiGeneral)
+            VarSet(VAR_0x8004, PC_LOCATION_SEVII_INSIDE);
+        else
+            VarSet(VAR_0x8004, PC_LOCATION_OTHER);
         return EventScript_PC;
+    }
     if (MetatileBehavior_IsClosedSootopolisDoor(metatileBehavior) == TRUE)
         return EventScript_ClosedSootopolisDoor;
     if (MetatileBehavior_IsSkyPillarClosedDoor(metatileBehavior) == TRUE)

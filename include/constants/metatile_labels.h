@@ -718,6 +718,10 @@
 #define METATILE_SecretBase_YellowBrick_Bottom          0x22E
 #define METATILE_SecretBase_YellowBrick_Top             0x226
 
+// gTileset_SeviiInsideBuilding
+#define METATILE_SeviiInsideBuilding_METATILE_SeviiBuilding_PC_Off  0x062
+#define METATILE_SeviiInsideBuilding_METATILE_SeviiBuilding_PC_On   0x063
+
 // gTileset_SeviiIslands6
 #define METATILE_SeviiIslands6_DottedHoleDoor_Open  0x2D8
 
