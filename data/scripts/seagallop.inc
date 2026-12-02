@@ -105,6 +105,7 @@ EventScript_SetSail::
 	end
 
 EventScript_CancelSail::
+	closemessage
 	release
 	end
 

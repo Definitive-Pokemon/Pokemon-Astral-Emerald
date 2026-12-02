@@ -71,18 +71,20 @@ Evostonemonguy::
 GiveNewTMs::
 	lock
 	msgbox Dikke, MSGBOX_DEFAULT
-	giveitem ITEM_TM51
-	giveitem ITEM_TM52
-	giveitem ITEM_TM53
-	giveitem ITEM_TM54
-	giveitem ITEM_TM55
-	giveitem ITEM_TM56
-	giveitem ITEM_TM57
-	giveitem ITEM_TM58
-	giveitem ITEM_TM59
-	giveitem ITEM_TM60
-	giveitem ITEM_TM61
 	giveitem ITEM_HM01
+	giveitem ITEM_HM02
+	giveitem ITEM_HM03
+	giveitem ITEM_HM04
+	giveitem ITEM_HM05
+	giveitem ITEM_HM06
+	giveitem ITEM_HM07
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
 	release
 	end
 
