@@ -77,6 +77,9 @@
 // gTileset_BattleTent
 #define METATILE_BattleTent_Door  0x26B
 
+// gTileset_BerryForest
+#define METATILE_BerryForest_Door  0x23B
+
 // gTileset_BikeShop
 #define METATILE_BikeShop_Barrier_Blue_Bottom      0x2CF
 #define METATILE_BikeShop_Barrier_Blue_BottomMid   0x2C7
@@ -718,6 +721,29 @@
 #define METATILE_SecretBase_YellowBrick_Bottom          0x22E
 #define METATILE_SecretBase_YellowBrick_Top             0x226
 
+// gTileset_SeviiGameCorner
+#define METATILE_SeviiGameCorner_Door  0x29B
+
+// gTileset_SeviiGeneral
+#define METATILE_SeviiGeneral_Double_Glass_Door  0x15B
+#define METATILE_SeviiGeneral_Glass_Door         0x062
+
+// gTileset_SeviiInsideBuilding
+#define METATILE_SeviiInsideBuilding_PC_Off  0x062
+#define METATILE_SeviiInsideBuilding_PC_On   0x063
+
+// gTileset_SeviiIslands123
+#define METATILE_SeviiIslands123_Door  0x2C9
+
+// gTileset_SeviiIslands5
+#define METATILE_SeviiIslands5_Door  0x29A
+
+// gTileset_SeviiIslands6
+#define METATILE_SeviiIslands6_Door  0x28C
+
+// gTileset_SeviiIslands67
+#define METATILE_SeviiIslands67_Door  0x28C
+
 // gTileset_Shop
 #define METATILE_Shop_Door_Elevator   0x285
 #define METATILE_Shop_Laptop1_Flash   0x258
@@ -791,41 +817,15 @@
 #define METATILE_Underwater_RockWall     0x21E
 
 // Other
+#define METATILE_DottedHoleDoor_Open           0x2D8
+#define METATILE_NetworkCenter_Door            0x2EB
 #define METATILE_RSMossdeepGym_RedArrow_Down   0x205
 #define METATILE_RSMossdeepGym_RedArrow_Left   0x20C
 #define METATILE_RSMossdeepGym_RedArrow_Right  0x204
 #define METATILE_RSMossdeepGym_RedArrow_Up     0x20D
 #define METATILE_RSMossdeepGym_Switch_Down     0x239
 #define METATILE_RSMossdeepGym_Switch_Up       0x238
-
-// gTileset_SeviiGeneral
-#define METATILE_SeviiGeneral_Double_Glass_Door  0x15B
-#define METATILE_SeviiGeneral_Glass_Door         0x062
-
-// gTileset_SeviiInsideBuilding
-#define METATILE_SeviiInsideBuilding_PC_Off  0x062
-#define METATILE_SeviiInsideBuilding_PC_On   0x063
-
-// gTileset_SeviiIslands123
-#define METATILE_SeviiIslands123_Door  0x2C9
-#define METATILE_NetworkCenter_Door    0x2EB
-#define METATILE_SeviiGameCorner_Door  0x29B
-
-// gTileset_BerryForest
-#define METATILE_BerryForest_Door  0x23B
-
-// gTileset_SeviiIslands45
-#define METATILE_SeviiDayCare_Door   0x239
-#define METATILE_SeviiIslands4_Door  0x22E
-
-// gTileset_SeviiIslands5
-#define METATILE_SeviiIslands5_Door  0x29A
-
-// gTileset_SeviiIslands6
-#define METATILE_DottedHoleDoor_Open 0x2D8
-#define METATILE_SeviiIslands6_Door  0x28C
-
-// gTileset_SeviiIslands67
-#define METATILE_SeviiIslands67_Door  0x28C
+#define METATILE_SeviiDayCare_Door             0x239
+#define METATILE_SeviiIslands4_Door            0x22E
 
 #endif // GUARD_METATILE_LABELS_H
