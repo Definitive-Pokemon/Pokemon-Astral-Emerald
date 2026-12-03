@@ -459,10 +459,8 @@ static const u8 *GetInteractedMetatileScript(struct MapPosition *position, u8 me
         return EventScript_TV;
     if (MetatileBehavior_IsPC(metatileBehavior) == TRUE)
     {
-        if (gMapHeader.mapLayout.primaryTileset == &gTileset_SeviiGeneral)
-            VarSet(VAR_0x8004, PC_LOCATION_SEVII_INSIDE);
-        else
-            VarSet(VAR_0x8004, PC_LOCATION_OTHER);
+        if (gMapHeader.mapLayout->primaryTileset == &gTileset_SeviiGeneral)
+            return EventScript_SeviiPC;
         return EventScript_PC;
     }
     if (MetatileBehavior_IsClosedSootopolisDoor(metatileBehavior) == TRUE)

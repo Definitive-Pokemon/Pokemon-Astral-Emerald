@@ -1,4 +1,12 @@
 EventScript_PC::
+	setvar VAR_0x8004, PC_LOCATION_OTHER
+	goto EventScript_PC_Continue
+
+EventScript_SeviiPC::
+	setvar VAR_0x8004, PC_LOCATION_SEVII_INSIDE
+	goto EventScript_PC_Continue
+
+EventScript_PC_Continue::
 	lockall
 	special DoPCTurnOnEffect
 	playse SE_PC_ON
