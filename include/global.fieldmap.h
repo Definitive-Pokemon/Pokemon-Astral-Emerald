@@ -355,6 +355,6 @@ extern u8 gSelectedObjectEvent;
 extern struct MapHeader gMapHeader;
 extern struct PlayerAvatar gPlayerAvatar;
 extern struct Camera gCamera;
-extern struct Tileset gTileset_SeviiGeneral;
+extern const struct Tileset gTileset_SeviiGeneral;
 
 #endif // GUARD_GLOBAL_FIELDMAP_H
