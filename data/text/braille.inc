@@ -190,3 +190,6 @@ UnownChamber_Random_Text_7:
 UnownChamber_Random_Text_8:
 	brailleformat 3, 0, 25, 19, 6, 3
 	.braille "WAITING.$"
+
+Braille_Text_Cut::
+	.braille "CUT$"
