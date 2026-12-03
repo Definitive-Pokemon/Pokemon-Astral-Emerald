@@ -807,7 +807,7 @@
 #define METATILE_SeviiInsideBuilding_PC_On   0x063
 
 // gTileset_SeviiIslands123
-#define METATILE_SeviiIslands123_Door  0x297
+#define METATILE_SeviiIslands123_Door  0x2C9
 #define METATILE_NetworkCenter_Door    0x2EB
 #define METATILE_SeviiGameCorner_Door  0x29B
 
@@ -816,13 +816,13 @@
 
 // gTileset_SeviiIslands45
 #define METATILE_SeviiDayCare_Door   0x239
-#define METATILE_SeviiIslands4_Door  0x21A
+#define METATILE_SeviiIslands4_Door  0x22E
 
 // gTileset_SeviiIslands5
 #define METATILE_SeviiIslands5_Door  0x29A
 
 // gTileset_SeviiIslands6
-#define METATILE_DottedHoleDoor_Open          0x2D8
+#define METATILE_DottedHoleDoor_Open 0x2D8
 #define METATILE_SeviiIslands6_Door  0x28C
 
 // gTileset_SeviiIslands67

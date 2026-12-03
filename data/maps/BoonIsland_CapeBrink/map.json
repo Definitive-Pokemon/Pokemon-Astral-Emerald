@@ -125,7 +125,7 @@
 
   ],
   "bg_events": [
-{
+    {
       "type": "hidden_item",
       "x": 43,
       "y": 19,
