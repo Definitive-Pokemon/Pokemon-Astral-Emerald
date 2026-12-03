@@ -1060,7 +1060,7 @@ static void PCTurnOnEffect_SetMetatile(s16 isScreenOn, s8 dx, s8 dy)
         if (gSpecialVar_0x8004 == PC_LOCATION_OTHER)
             metatileId = METATILE_Building_PC_Off;
         else if (gSpecialVar_0x8004 == PC_LOCATION_SEVII_INSIDE)
-            metatileId = METATILE_SeviiBuilding_PC_Off;
+            metatileId = METATILE_SeviiInsideBuilding_PC_Off;
         else if (gSpecialVar_0x8004 == PC_LOCATION_BRENDANS_HOUSE)
             metatileId = METATILE_BrendansMaysHouse_BrendanPC_Off;
         else if (gSpecialVar_0x8004 == PC_LOCATION_MAYS_HOUSE)
@@ -1072,7 +1072,7 @@ static void PCTurnOnEffect_SetMetatile(s16 isScreenOn, s8 dx, s8 dy)
         if (gSpecialVar_0x8004 == PC_LOCATION_OTHER)
             metatileId = METATILE_Building_PC_On;
         else if (gSpecialVar_0x8004 == PC_LOCATION_SEVII_INSIDE)
-            metatileId = METATILE_SeviiBuilding_PC_On;
+            metatileId = METATILE_SeviiInsideBuilding_PC_On;
         else if (gSpecialVar_0x8004 == PC_LOCATION_BRENDANS_HOUSE)
             metatileId = METATILE_BrendansMaysHouse_BrendanPC_On;
         else if (gSpecialVar_0x8004 == PC_LOCATION_MAYS_HOUSE)
@@ -1114,7 +1114,7 @@ static void PCTurnOffEffect(void)
     if (gSpecialVar_0x8004 == PC_LOCATION_OTHER)
         metatileId = METATILE_Building_PC_Off;
     else if (gSpecialVar_0x8004 == PC_LOCATION_SEVII_INSIDE)
-        metatileId = METATILE_SeviiBuilding_PC_Off;
+        metatileId = METATILE_SeviiInsideBuilding_PC_Off;
     else if (gSpecialVar_0x8004 == PC_LOCATION_BRENDANS_HOUSE)
         metatileId = METATILE_BrendansMaysHouse_BrendanPC_Off;
     else if (gSpecialVar_0x8004 == PC_LOCATION_MAYS_HOUSE)

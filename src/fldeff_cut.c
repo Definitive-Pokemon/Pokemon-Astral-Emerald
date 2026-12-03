@@ -320,7 +320,7 @@ bool8 FldEff_UseCutOnTree(void)
 static void FieldCallback_BrailleWallCut(void)
 {
     FieldEffectActiveListRemove(FLDEFF_USE_CUT_ON_GRASS);
-    MapGridSetMetatileIdAt(31, 31, METATILE_SeviiIslands6_DottedHoleDoor_Open);
+    MapGridSetMetatileIdAt(31, 31, METATILE_DottedHoleDoor_Open);
     DrawWholeMapView();
     PlaySE(SE_BANG);
     FlagSet(FLAG_USED_CUT_ON_RUIN_VALLEY_BRAILLE);

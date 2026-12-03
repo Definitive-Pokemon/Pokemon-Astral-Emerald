@@ -131,6 +131,18 @@ static const u8 sDoorAnimTiles_TrainerHillLobbyElevator[] = INCBIN_U8("graphics/
 static const u16 sDoorNullPalette48[16] = {};
 static const u8 sDoorAnimTiles_TrainerHillRoofElevator[] = INCBIN_U8("graphics/door_anims/trainer_hill_roof_elevator.4bpp");
 static const u16 sDoorNullPalette49[16] = {};
+static const u8 sDoorAnimTiles_Sevii[] = INCBIN_U8("graphics/door_anims/sevii.4bpp");
+static const u16 sDoorNullPalette50[16] = {};
+static const u8 sDoorAnimTiles_JoyfulGameCorner[] = INCBIN_U8("graphics/door_anims/joyful_game_corner.4bpp");
+static const u16 sDoorNullPalette51[16] = {};
+static const u8 sDoorAnimTiles_FloeIslandDaycare[] = INCBIN_U8("graphics/door_anims/floe_island_day_care.4bpp");
+static const u16 sDoorNullPalette52[16] = {};
+static const u8 sDoorAnimTiles_SeviiGlass[] = INCBIN_U8("graphics/door_anims/sliding_single.4bpp");
+static const u16 sDoorNullPalette53[16] = {};
+static const u8 sDoorAnimTiles_SeviiGlassDouble[] = INCBIN_U8("graphics/door_anims/sliding_double.4bpp");
+static const u16 sDoorNullPalette54[16] = {};
+static const u8 sDoorAnimTiles_NetworkCenter[] = INCBIN_U8("graphics/door_anims/knot_island_poke_center.4bpp");
+static const u16 sDoorNullPalette55[16] = {};
 
 static const struct DoorAnimFrame sSmallDoorOpenAnimFrames[] =
 {
@@ -238,6 +250,12 @@ static const u8 sDoorAnimPalettes_BattleDomePreBattleRoom[] = {9, 9, 7, 7, 7, 7,
 static const u8 sDoorAnimPalettes_BattleTentInterior[] = {9, 9, 9, 9, 9, 9, 9, 9};
 static const u8 sDoorAnimPalettes_TrainerHillLobbyElevator[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_TrainerHillRoofElevator[] = {9, 9, 7, 7, 7, 7, 7, 7};
+static const u8 sDoorAnimPalettes_Sevii[] = {5, 5, 5, 5, 5, 5, 5, 5};
+static const u8 sDoorAnimPalettes_SlidingSingle[] = {3, 3, 3, 3, 3, 3, 3, 3};
+static const u8 sDoorAnimPalettes_SlidingDouble[] = {3, 3, 3, 3, 3, 3, 3, 3};
+static const u8 sDoorAnimPalettes_JoyfulGameCorner[] = {3, 3, 3, 3, 3, 3, 3, 3};
+static const u8 sDoorAnimPalettes_NetworkCenter[] = {3, 3, 3, 3, 3, 3, 3, 3};
+static const u8 sDoorAnimPalettes_FloeIslandDayCare[] = {3, 3, 3, 3, 3, 3, 3, 3};
 
 static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 {
@@ -296,6 +314,16 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
     {METATILE_BattleTent_Door,                              DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_BattleTentInterior, sDoorAnimPalettes_BattleTentInterior},
     {METATILE_TrainerHill_Door_Elevator_Lobby,              DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_TrainerHillLobbyElevator, sDoorAnimPalettes_TrainerHillLobbyElevator},
     {METATILE_TrainerHill_Door_Elevator_Roof,               DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_TrainerHillRoofElevator, sDoorAnimPalettes_TrainerHillRoofElevator},
+    {METATILE_SeviiGeneral_Double_Glass_Door,               DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_SeviiGlassDouble, sDoorAnimPalettes_SlidingDouble},
+    {METATILE_SeviiGeneral_Glass_Door,                      DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_SeviiGlass, sDoorAnimPalettes_SlidingSingle},
+    {METATILE_NetworkCenter_Door,                           DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_NetworkCenter, sDoorAnimPalettes_NetworkCenter},
+    {METATILE_SeviiGameCorner_Door,                         DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_JoyfulGameCorner, sDoorAnimPalettes_JoyfulGameCorner},
+    {METATILE_BerryForest_Door,                             DOOR_SOUND_NORMAL,  1, sDoorAnimTiles_Sevii, sDoorAnimPalettes_Sevii},
+    {METATILE_SeviiDayCare_Door,                            DOOR_SOUND_NORMAL,  1, sDoorAnimTiles_Sevii, sDoorAnimPalettes_Sevii},
+    {METATILE_SeviiIslands4_Door,                           DOOR_SOUND_NORMAL,  1, sDoorAnimTiles_Sevii, sDoorAnimPalettes_Sevii},
+    {METATILE_SeviiIslands5_Door,                           DOOR_SOUND_NORMAL,  1, sDoorAnimTiles_Sevii, sDoorAnimPalettes_Sevii},
+    {METATILE_SeviiIslands6_Door,                           DOOR_SOUND_NORMAL,  1, sDoorAnimTiles_Sevii, sDoorAnimPalettes_Sevii},
+    {METATILE_SeviiIslands67_Door,                          DOOR_SOUND_NORMAL,  1, sDoorAnimTiles_Sevii, sDoorAnimPalettes_Sevii},
     {},
 };
 
