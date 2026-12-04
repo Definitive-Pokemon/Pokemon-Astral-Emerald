@@ -1,28 +1,59 @@
-# POKÉMON MODERN EMERALD
+# Pokemon Astral Emerald
 
-This is a decompilation of Pokémon Emerald, edited to be "Pokémon Modern Emerald".
-You can get more information about Modern Emerald at [Pokecommunity](https://www.pokecommunity.com/showthread.php?t=494005)
+This project is still a work in progress! The aim is to create an Emerald that offers even more then the original, while addressing problems.
+It's based on Modern Emerald, by [resetes12](https://github.com/resetes12).
 
 
-# 🦀 MODERN EMERALD EXPANDS!
+Sprite Artists:
+ZuperZACH
+Isona
 
-Official releases:
-* [Pokémon Modern Heart and Soul 1.2.1m2](https://github.com/resetes12/HNS_modern) by myself
-    * Experience Heart and Soul 1.2.1, but now with enhancements, bug fixes, and other stuff.
-        * You are better off playing Heart and Soul 2.0 unless you want trading.
-        * Saves from 1.2.1 are compatible with 1.2.1m2 only.
-* Pokémon Modern FireRed & LeafGreen by myself
-    * _Soon_ ™️. Experience FRLG using Modern Emerald and Heart and Soul as base, with all its features.
+Credit to sprites animations and code from Emerald Expanded for:
+ - Dazzling gleam
+ - Energy ball
+ - X-scissor
+ - Stone edge
+ - Avalanche
+ - Double Hit
+ - Freezing glare
+ - Thunderous kick
+ - Fiery wrath
+ - Searing shot
+ - Judgment?
+ - All new evolution items
 
-Modern Emerald has been used as a base to create other hacks:
-* [Pokémon Heart and Soul (up to 1.2.1)](https://github.com/PokemonHnS-Development/pokemonHnS) by @lildill31
-    * **NOTE** Heart and Soul 2.0 does not use Modern Emerald as base.
-    * Experience Johto and Kanto, but for the GBA!
-* [Pokémon Emerald Worped](https://github.com/worpbane/pokeemerald-worped/) by @worpbane
+Credit to OpticalMagician/Starkiller4011 for the multi region map support for Emerald.
 
-Modern Emerald also has some small mods:
-* [Modern Emerald with ORAS Tilset](https://github.com/lbsbezerra/pokeemerald-modern-oras) by @lbsbezerra
+Credit to the pret team, for not only the decomp projects as a whole, but also answering questions and helping out with coding issues.
 
+Total new moves:
+Dark pulse
+Psycho cut
+Focus blast
+Power gem
+Shadow claw
+Flash cannon
+Air slash
+Bug buzz
+Dragon pulse
+Earth power
+Play rough
+Moonblast
+Poison jab
+Heal pulse
+Dazzling gleam
+Energy ball
+X-scissor
+Stone edge
+Avalanche
+Crush grip (implementation by Elwin)
+Blood moon
+Judgment
+Freezing glare
+Thunderous kick
+Fiery wrath
+Searing shot
+Double hit
 
 # 📃 DOCUMENTATION:
 
