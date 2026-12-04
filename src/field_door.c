@@ -398,7 +398,7 @@ static void DrawCurrentDoorAnimFrame(const struct DoorGraphics *gfx, u32 x, u32 
     }
     else
     {
-        BuildDoorTiles(&tiles[0], DOOR_TILE_START_SIZE_3 + 4, &paletteNums[4]);
+        BuildDoorTiles(&tiles[0], DOOR_TILE_START_SIZE_1 + 0, &paletteNums[0]);
         DrawDoorMetatileAt(x, y, &tiles[0]);
     }
 }
