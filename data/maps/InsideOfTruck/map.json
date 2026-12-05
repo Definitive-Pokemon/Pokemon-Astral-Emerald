@@ -73,7 +73,7 @@
       "x": 4,
       "y": 3,
       "elevation": 0,
-      "dest_map": "",
+      "dest_map": "MAP_DEBUG",
       "dest_warp_id": "0"
     }
   ],
