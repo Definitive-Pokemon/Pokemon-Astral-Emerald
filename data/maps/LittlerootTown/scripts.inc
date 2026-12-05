@@ -86,6 +86,62 @@ GiveNewTMs::
 	release
 	end
 
+SignLittleroot::
+	msgbox Littleroot, MSGBOX_DEFAULT
+	end
+
+SignChampRoom::
+	msgbox ChampRoom, MSGBOX_DEFAULT
+	end
+
+SignEvergrande::
+	msgbox Evergrande, MSGBOX_DEFAULT
+	end
+
+SignNewMauville::
+	msgbox NewMauville, MSGBOX_DEFAULT
+	end
+
+SignWoods::
+	msgbox Woods, MSGBOX_DEFAULT
+	end
+
+SignPyrePeak::
+	msgbox PyrePeak, MSGBOX_DEFAULT
+	end
+
+SignMarine::
+	msgbox Marine, MSGBOX_DEFAULT
+	end
+
+SignTerra::
+	msgbox Terra, MSGBOX_DEFAULT
+	end
+
+Littleroot::
+	.string "Littleroot Town$"
+
+ChampRoom::
+	.string "Champion's Chamber$"
+
+Evergrande::
+	.string "Evergrande City$"
+
+NewMauville::
+	.string "New Mauville$"
+
+Petalburg Woods::
+	.string "Petalburg Woods$"
+
+PyrePeak::
+	.string "Mt. Pyre Peak$"
+
+Marine::
+	.string "Marine Cave$"
+
+Terra::
+	.string "Terra Cave$"
+
 Dikke::
 	.string "Ik ben zo fucking dik Ploetjes!\n"
 	.string "Ik ben Dikzak Buik!\p"

@@ -4570,6 +4570,16 @@
       "secondary_tileset": "gTileset_NavelRock",
       "border_filepath": "data/layouts/NavelRock_Unown_Room_2/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Unown_Room_2/map.bin"
+    },
+    {
+      "id": "LAYOUT_DEBUG",
+      "name": "Debug_Layout",
+      "width": 30,
+      "height": 19,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Underwater",
+      "border_filepath": "data/layouts/Debug/border.bin",
+      "blockdata_filepath": "data/layouts/Debug/map.bin"
     }
   ]
 }

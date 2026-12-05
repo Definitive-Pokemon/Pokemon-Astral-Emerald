@@ -456,7 +456,8 @@
     "VictoryRoad_Moltres",
     "VictoryRoad_Moltres2",
     "MeteorFalls_Articuno",
-    "ScorchedSlab_Zapdos"
+    "ScorchedSlab_Zapdos",
+    "Debug"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",
