@@ -130,7 +130,7 @@ Evergrande::
 NewMauville::
 	.string "New Mauville$"
 
-Petalburg Woods::
+Woods::
 	.string "Petalburg Woods$"
 
 PyrePeak::
