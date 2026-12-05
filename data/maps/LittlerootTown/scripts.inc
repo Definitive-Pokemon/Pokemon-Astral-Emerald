@@ -211,7 +211,7 @@ Debug_Text_Old:
 	.string "Vanilla teams$"
 
 Debug_Text_Modern:
-	.string "Astral teams!$"
+	.string "Legacy teams!$"
 
 LittlerootTown_Disable_Pokeball_Mints::
 	setflag FLAG_MODEST_MINT_LILYCOVE
