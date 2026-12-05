@@ -88,35 +88,46 @@ GiveNewTMs::
 
 SignLittleroot::
 	msgbox Littleroot, MSGBOX_DEFAULT
+	release
 	end
 
 SignChampRoom::
 	msgbox ChampRoom, MSGBOX_DEFAULT
+	release
 	end
 
 SignEvergrande::
 	msgbox Evergrande, MSGBOX_DEFAULT
+	release
 	end
 
 SignNewMauville::
 	msgbox NewMauville, MSGBOX_DEFAULT
+	release
 	end
 
 SignWoods::
 	msgbox Woods, MSGBOX_DEFAULT
+	release
 	end
 
 SignPyrePeak::
 	msgbox PyrePeak, MSGBOX_DEFAULT
+	release
 	end
 
 SignMarine::
 	msgbox Marine, MSGBOX_DEFAULT
+	release
 	end
 
 SignTerra::
 	msgbox Terra, MSGBOX_DEFAULT
+	release
 	end
+
+Started::
+	.string "Your adventure has started.$"
 
 Littleroot::
 	.string "Littleroot Town$"
@@ -168,6 +179,7 @@ GiveLegends::
 	call_if_unset FLAG_UNLIMITIED_WONDERTRADE, SetWonderTradeModeLimited
 	setflag FLAG_SYS_B_DASH
 	setflag FLAG_SYS_POKEDEX_GET
+	msgbox Started, MSGBOX_DEFAULT
 	release
 	end
 
