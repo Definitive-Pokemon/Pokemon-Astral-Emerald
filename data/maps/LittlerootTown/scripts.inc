@@ -167,6 +167,7 @@ GiveLegends::
 	setvar VAR_LITTLEROOT_TOWN_STATE, 3
 	call_if_unset FLAG_UNLIMITIED_WONDERTRADE, SetWonderTradeModeLimited
 	setflag FLAG_SYS_B_DASH
+	setflag FLAG_SYS_POKEDEX_GET
 	release
 	end
 
