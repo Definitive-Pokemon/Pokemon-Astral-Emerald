@@ -4,10 +4,6 @@ This project is still a work in progress! The aim is to create an Emerald that o
 It's based on Modern Emerald, by [resetes12](https://github.com/resetes12).
 
 
-Sprite Artists:
-ZuperZACH
-Isona
-
 Credit to sprites animations and code from Emerald Expanded for:
  - Dazzling gleam
  - Energy ball
@@ -23,6 +19,8 @@ Credit to sprites animations and code from Emerald Expanded for:
  - All new evolution items
 
 Credit to OpticalMagician/Starkiller4011 for the multi region map support for Emerald.
+
+Credit to ZuperZACH and Isona for the team Magma and Aqua admin sprites from [Emerald Legacy](https://pokemonlegacy.com/emerald-legacy)
 
 Credit to the pret team, for not only the decomp projects as a whole, but also answering questions and helping out with coding issues.
 
