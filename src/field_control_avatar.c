@@ -634,6 +634,10 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
 
     if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_FORCED_MOVE) && !MetatileBehavior_IsForcedMovementTile(metatileBehavior))
     {
+        if (ShouldUpdateGymLeaderRematches() == TRUE)
+        {
+            UpdateGymLeaderRematch();
+        }
         if (UpdatePoisonStepCounter() == TRUE)
         {
             ScriptContext_SetupScript(EventScript_FieldPoison);
@@ -678,6 +682,12 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
         if (ShouldDoRivalRayquazaCall() == TRUE)
         {
             ScriptContext_SetupScript(MossdeepCity_SpaceCenter_2F_EventScript_RivalRayquazaCall);
+            return TRUE;
+        }
+        if (ShouldDoNormanRematchCall() == TRUE)
+        {
+            UpdateGymLeaderRematch();
+            ScriptContext_SetupScript(PetalburgCity_Gym_EventScript_NormanRematchCall);
             return TRUE;
         }
     }
