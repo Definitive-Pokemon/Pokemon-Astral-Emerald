@@ -12494,6 +12494,7 @@ const union {
         .STEEL_WING = TRUE,
         .STRENGTH = TRUE,
         .ROCK_SMASH = TRUE,
+        .FOCUS_BLAST = TRUE,
     } },
 
     [SPECIES_MOLTRES_GALAR] = { .learnset = {
@@ -12519,6 +12520,7 @@ const union {
         .STEEL_WING = TRUE,
         .SNATCH = TRUE,
         .FLY = TRUE,
+        .DARK_PULSE = TRUE,
     } },         
 };
 
