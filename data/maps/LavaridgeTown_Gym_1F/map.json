@@ -105,7 +105,7 @@
       "x": 14,
       "y": 18,
       "elevation": 3,
-      "dest_map": "MAP_LAVARIDGE_TOWN",
+      "dest_map": "MAP_DEBUG",
       "dest_warp_id": "1"
     },
     {

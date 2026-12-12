@@ -495,7 +495,7 @@
       "x": 7,
       "y": 35,
       "elevation": 3,
-      "dest_map": "MAP_MOSSDEEP_CITY",
+      "dest_map": "MAP_DEBUG",
       "dest_warp_id": "1"
     },
     {
