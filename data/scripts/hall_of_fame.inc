@@ -21,6 +21,16 @@ EverGrandeCity_HallOfFame_EventScript_SetGameClearFlags::
 	call_if_unset FLAG_RECEIVED_BELDUM, EverGrandeCity_HallOfFame_EventScript_ShowStevensHouseBeldum
 	setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_RIVAL_BEDROOM
 	setflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_RIVAL_BEDROOM
+	settrainerflag TRAINER_ROXANNE_2
+	settrainerflag TRAINER_BRAWLY_2
+	settrainerflag TRAINER_WATTSON_2
+	settrainerflag TRAINER_FLANNERY_2
+	settrainerflag TRAINER_NORMAN_2
+	settrainerflag TRAINER_WINONA_2
+	settrainerflag TRAINER_TATE_AND_LIZA_2
+	settrainerflag TRAINER_JUAN_2
+	setflag FLAG_REMATCH_READY_JUAN
+	setvar VAR_EVER_GRANDE_CITY_STATE, 1
 	call_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 0, EverGrandeCity_HallOfFame_EventScript_ReadyDexUpgradeEvent
 	return
 
