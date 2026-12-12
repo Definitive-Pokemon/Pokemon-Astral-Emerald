@@ -15,7 +15,7 @@ LavaridgeTown_Gym_1F_OnFrame:
 LavaridgeTown_Gym_1F_EventScript_TryRematchReward::
 	setvar VAR_TEMP_1, 0
 	goto_if_set FLAG_GOT_FLANNERY_REMATCH_REWARD, LavaridgeTown_Gym_1F_EventScript_TryRematchRewardEnd
-	checktrainerflag TRAINER_FLANNERY_3
+	setvar 0x8005 TRAINER_FLANNERY_3
 	special HasRematchBeenFought
 	goto_if_eq VAR_RESULT, TRUE, LavaridgeTown_Gym_1F_EventScript_GiveRematchReward
 LavaridgeTown_Gym_1F_EventScript_TryRematchRewardEnd::
@@ -117,7 +117,7 @@ LavaridgeTown_Gym_1F_EventScript_GiveOverheat::
 
 LavaridgeTown_Gym_1F_EventScript_FlanneryRematch::
 	goto_if_set FLAG_GOT_FLANNERY_REMATCH_REWARD, LavaridgeTown_Gym_1F_EventScript_FlanneryRematchContinue
-	checktrainerflag TRAINER_FLANNERY_3
+	setvar 0x8005 TRAINER_FLANNERY_3
 	special HasRematchBeenFought
 	goto_if_eq VAR_RESULT, TRUE, LavaridgeTown_Gym_1F_EventScript_GiveRematchReward
 LavaridgeTown_Gym_1F_EventScript_FlanneryRematchContinue::
