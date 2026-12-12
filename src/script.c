@@ -563,19 +563,19 @@ void DisableChallengesAfterBeatingGamePkmCenterChallenge(void)
 void CheckNuzlockeMode(void)
 {
     if (!gSaveBlock1Ptr->tx_Nuzlocke_EasyMode)
-        VarSet(VAR_UNUSED_0x40DB, 0);
+        VarSet(VAR_NUZLOCKE_EASY_0x40DB, 0);
     else if (gSaveBlock1Ptr->tx_Nuzlocke_EasyMode)
-        VarSet(VAR_UNUSED_0x40DB, 1);
+        VarSet(VAR_NUZLOCKE_EASY_0x40DB, 1);
 
     if (!gSaveBlock1Ptr->tx_Challenges_Nuzlocke)
-        VarSet(VAR_UNUSED_0x40FE, 0);
+        VarSet(VAR_NUZLOCKE_CHALLENGES_0x40FE, 0);
     else if (gSaveBlock1Ptr->tx_Challenges_Nuzlocke)
-        VarSet(VAR_UNUSED_0x40FE, 1);
+        VarSet(VAR_NUZLOCKE_CHALLENGES_0x40FE, 1);
     
     if (!gSaveBlock1Ptr->tx_Challenges_NuzlockeHardcore)
-        VarSet(VAR_UNUSED_0x40FF, 0);
+        VarSet(VAR_NUZLOCKE_HARDCORE_0x40FF, 0);
     else if (gSaveBlock1Ptr->tx_Challenges_NuzlockeHardcore)
-        VarSet(VAR_UNUSED_0x40FF, 1);
+        VarSet(VAR_NUZLOCKE_HARDCORE_0x40FF, 1);
 }
 
 //Unused for now, but useful if used

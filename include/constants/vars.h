@@ -236,8 +236,8 @@
 #define VAR_SOOTOPOLIS_WALLACE_STATE                     0x40D8
 #define VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT 0x40D9
 #define VAR_REGISTER_BIRCH_STATE                         0x40DA
-#define VAR_UNUSED_0x40DB                                0x40DB // Unused Var
-#define VAR_UNUSED_0x40DC                                0x40DC // Unused Var
+#define VAR_NUZLOCKE_EASY                                0x40DB
+#define VAR_NORMAN_REMATCH_CALL_STEP_COUNTER             0x40DC
 #define VAR_GIFT_PICHU_SLOT                              0x40DD
 #define VAR_GIFT_UNUSED_1                                0x40DE // Var is written to, but never read
 #define VAR_GIFT_UNUSED_2                                0x40DF // Var is written to, but never read
@@ -271,12 +271,8 @@
 #define VAR_TEST                                         0x40FB // Test VAR
 #define VAR_TEST_DARK                                    0x40FC
 #define VAR_WONDERTRADE                                  0x40FD // 0 and 1 -> First time message when entering Wondertrade. 2 -> No message.
-#define VAR_NORMAN_REMATCH_CALL_STEP_COUNTER             0x40FE
-#define VAR_UNUSED_0x40FF                                0x40FF // Unused Var
-
-#define VARS_END                                         0x40FF
-#define VARS_COUNT                                       (VARS_END - VARS_START + 1)
-
+#define VAR_NUZLOCKE_CHALLENGES                          0x40FE
+#define VAR_NUZLOCKE_HARDCORE                            0x40FF
 #define SPECIAL_VARS_START            0x8000
 // special vars
 // They are commonly used as parameters to commands, or return values from commands.
