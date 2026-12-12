@@ -75,5 +75,6 @@ void SetNuzlockeChecks(void);
 
 void DoStandardWildBattle_Debug(void);
 void BattleSetup_StartTrainerBattle_Debug(void);
+s32 FirstBattleTrainerIdToRematchTableId(const struct RematchTrainer *table, u16 trainerId);
 
 #endif // GUARD_BATTLE_SETUP_H
