@@ -9473,6 +9473,16 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 mode, u16 evolutionItem)
                     }
                 }
                 break;
+            case EVO_MAP:
+                {
+                    u16 location = gEvolutionAreaTable[gEvolutionTable[species][i].param];
+                    if (gSaveBlock1Ptr->location.mapGroup == location >> 8
+                     && gSaveBlock1Ptr->location.mapNum == location & 0xFF)
+                    {
+                        targetSpecies = gEvolutionTable[species][i].targetSpecies;
+                    }
+                    break;
+                }
             }
         }
         break;
@@ -9492,16 +9502,6 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 mode, u16 evolutionItem)
                     targetSpecies = gEvolutionTable[species][i].targetSpecies;
                 }
                 break;
-            case EVO_MAP:
-                {
-                    u16 location = gEvolutionAreaTable[gEvolutionTable[species][i].param];
-                    if (gSaveBlock1Ptr->location.mapGroup == location >> 8
-                     && gSaveBlock1Ptr->location.mapNum == location & 0xFF)
-                    {
-                        targetSpecies = gEvolutionTable[species][i].targetSpecies;
-                    }
-                    break;
-                }
             }
         }
         break;
