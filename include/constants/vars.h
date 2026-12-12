@@ -273,6 +273,12 @@
 #define VAR_WONDERTRADE                                  0x40FD // 0 and 1 -> First time message when entering Wondertrade. 2 -> No message.
 #define VAR_NUZLOCKE_CHALLENGES                          0x40FE
 #define VAR_NUZLOCKE_HARDCORE                            0x40FF
+
+
+
+#define VARS_END                                         0x40FF
+#define VARS_COUNT                                       (VARS_END - VARS_START + 1)
+
 #define SPECIAL_VARS_START            0x8000
 // special vars
 // They are commonly used as parameters to commands, or return values from commands.

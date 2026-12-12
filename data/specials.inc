@@ -577,4 +577,5 @@ gSpecials::
 	def_special UpdateGymLeaderRematch
 	def_special AstralTrainerTeamsEnabled
 	def_special PlayerHasMESpeciesOrItem
+	def_special HasRematchBeenFought
 

@@ -85,13 +85,13 @@ Debug_Script_6::
 
 Debug_Script_7::
 	callnative CheckNuzlockeMode
-	buffernumberstring STR_VAR_1, VAR_UNUSED_0x40DB
+	buffernumberstring STR_VAR_1, VAR_NUZLOCKE_EASY
 	msgbox Text_Easy_Mode, MSGBOX_DEFAULT
 	closemessage
-	buffernumberstring STR_VAR_1, VAR_UNUSED_0x40FE
+	buffernumberstring STR_VAR_1, VAR_NUZLOCKE_CHALLENGES
 	msgbox Text_Normal_Mode, MSGBOX_DEFAULT
 	closemessage
-	buffernumberstring STR_VAR_1, VAR_UNUSED_0x40FF
+	buffernumberstring STR_VAR_1, VAR_NUZLOCKE_HARDCORE
 	msgbox Text_Hard_Mode, MSGBOX_DEFAULT
 	closemessage
 	end

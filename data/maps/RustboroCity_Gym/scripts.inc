@@ -10,6 +10,7 @@ RustboroCity_Gym_EventScript_TryRematchReward::
 	setvar VAR_TEMP_1, 0
 	goto_if_set FLAG_GOT_ROXANNE_REMATCH_REWARD, RustboroCity_Gym_EventScript_TryRematchRewardEnd
 	checktrainerflag TRAINER_ROXANNE_3
+	special HasRematchBeenFought
 	goto_if_eq VAR_RESULT, TRUE, RustboroCity_Gym_EventScript_GiveRematchReward
 RustboroCity_Gym_EventScript_TryRematchRewardEnd::
 	ClearTrainerFlag TRAINER_ROXANNE_5
@@ -57,6 +58,7 @@ RustboroCity_Gym_EventScript_GiveRockTombFinite::
 RustboroCity_Gym_EventScript_RoxanneRematch::
 	goto_if_set FLAG_GOT_ROXANNE_REMATCH_REWARD, RustboroCity_Gym_EventScript_RoxanneRematchContinue
 	checktrainerflag TRAINER_ROXANNE_3
+	special HasRematchBeenFought
 	goto_if_eq VAR_RESULT, TRUE, RustboroCity_Gym_EventScript_GiveRematchReward
 RustboroCity_Gym_EventScript_RoxanneRematchContinue::
 	setvar VAR_TEMP_1, 1
