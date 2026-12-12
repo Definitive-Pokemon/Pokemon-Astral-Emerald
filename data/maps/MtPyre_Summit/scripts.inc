@@ -105,27 +105,7 @@ MtPyre_Summit_EventScript_TeamAquaExits::
 	closemessage
 	applymovement LOCALID_MATT, MtPyre_Summit_Movement_MattWalksToPlayer
 	waitmovement 0
-	setvar VAR_0x8004, SPECIAL_BATTLE_ARCHIE_AND_MATT
-	setvar VAR_0x8005, 0
-	special DoSpecialTrainerBattle
-	waitstate
-	switch VAR_RESULT
-	case 1, MtPyre_Summit_EventScript_TeamAquaExits2
-	fadescreen FADE_TO_BLACK
-	special SetCB2WhiteOut
-	waitstate
-	releaseall
-	end
-
-MtPyre_Summit_EventScript_ArchieTrainer::
-	trainerbattle TRAINER_BATTLE_SET_TRAINER_A, TRAINER_ARCHIE_MT_PYRE, 0, MossdeepCity_Gym_Text_ArchieDefeat, MossdeepCity_Gym_Text_ArchieDefeat
-	end
-
-MtPyre_Summit_EventScript_MattTrainer::
-	trainerbattle TRAINER_BATTLE_SET_TRAINER_B, TRAINER_MATT_MT_PYRE, 0, MossdeepCity_Gym_Text_MattDefeat, MossdeepCity_Gym_Text_MattDefeat
-	end
-
-MtPyre_Summit_EventScript_TeamAquaExits2::
+	trainerbattle_two_trainers TRAINER_ARCHIE_MT_PYRE, MossdeepCity_Gym_Text_ArchieDefeat, TRAINER_MATT_MT_PYRE, MossdeepCity_Gym_Text_MattDefeat
 	msgbox MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo, MSGBOX_DEFAULT
 	closemessage
 	fadescreenswapbuffers FADE_TO_BLACK
