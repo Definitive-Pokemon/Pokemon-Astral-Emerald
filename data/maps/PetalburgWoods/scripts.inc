@@ -4,6 +4,16 @@
 PetalburgWoods_MapScripts::
 	.byte 0
 
+PetalburgWoods_EventScript_MossRock::
+	lock
+	msgbox PetalburgWoods_Text_MossRock, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgWoods_Text_MossRock::
+	.string "The rock is covered in moss.\n"
+	.string "It feels pleasantly cool.$"
+
 PetalburgWoods_EventScript_DevonResearcherLeft::
 	lockall
 	call PetalburgWoods_EventScript_DevonResearcherIntro

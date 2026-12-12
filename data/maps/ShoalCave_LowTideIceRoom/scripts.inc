@@ -7,3 +7,13 @@ ShoalCave_LowTideIceRoom_MapScripts::
 ShoalCave_LowTideIceRoom_OnTransition::
 	callnative ChangeEncounterTable
 	end
+
+ShoalCave_LowTideIceRoom_EventScript_IceRock::
+	lock
+	msgbox ShoalCave_LowTideIceRoom_Text_IceRock, MSGBOX_DEFAULT
+	release
+	end
+
+ShoalCave_LowTideIceRoom_Text_IceRock::
+	.string "The boulder is encrusted with ice.\n"
+	.string "It is bone chilling to touch.$"
