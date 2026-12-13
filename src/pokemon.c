@@ -9478,8 +9478,7 @@ u16 GetEvolutionTargetSpecies(struct Pokemon *mon, u8 mode, u16 evolutionItem)
             case EVO_MAP:
                 {
                     u16 location = gEvolutionAreaTable[gEvolutionTable[species][i].param];
-                    if (gSaveBlock1Ptr->location.mapGroup == location >> 8
-                     && gSaveBlock1Ptr->location.mapNum == location & 0xFF)
+                    if (((gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum) == location)
                     {
                         targetSpecies = gEvolutionTable[species][i].targetSpecies;
                     }
